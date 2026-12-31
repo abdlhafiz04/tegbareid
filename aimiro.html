@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aimiro — Hobbies &amp; Interests</title>
+  <meta
+    name="description"
+    content="Profile page for Aimiro highlighting his hobbies and interests."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Pure-CSS Toggle Switches (No JavaScript) -->
+  <input type="checkbox" id="lang-toggle" class="toggle-input" aria-label="Toggle language between English and Amharic" />
+  <input type="checkbox" id="light-toggle" class="toggle-input" aria-label="Toggle brightness between dark and light mode" />
+
+  <div class="page">
+    <!-- Header & Navigation -->
+    <header class="header">
+      <div class="container nav">
+        <a href="index.html" class="logo">
+          <span class="lang-en">Aimiro</span><span class="lang-am">አይሚሮ</span><span class="dot">.</span>
+        </a>
+
+        <div class="nav-right">
+          <nav class="nav-links">
+            <a href="index.html"><span class="lang-en">Home</span><span class="lang-am">መነሻ</span></a>
+            <a href="#hobbies"><span class="lang-en">Hobbies</span><span class="lang-am">የትርፍ ጊዜ</span></a>
+            <a href="aimiro.html" class="active"><span class="lang-en">Aimiro</span><span class="lang-am">አይሚሮ</span></a>
+          </nav>
+
+          <!-- Language & Brightness Buttons -->
+          <div class="controls">
+            <label for="lang-toggle" class="toggle-btn" title="Change language">
+              <span class="lang-en">አማርኛ</span>
+              <span class="lang-am">English</span>
+            </label>
+
+            <label for="light-toggle" class="toggle-btn" title="Change brightness">
+              <span class="mode-dark">☀️ <span class="lang-en">Light</span><span class="lang-am">ብርሃን</span></span>
+              <span class="mode-light">🌙 <span class="lang-en">Dark</span><span class="lang-am">ጨለማ</span></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <p class="subtitle">
+            <span class="lang-en">Profile &bull; Hobbies &amp; Interests</span>
+            <span class="lang-am">መገለጫ &bull; የትርፍ ጊዜ ማሳለፊያዎች</span>
+          </p>
+          <h1>
+            <span class="lang-en">Hi, I'm <span class="name-glow">Aimiro</span></span>
+            <span class="lang-am">ሰላም፣ እኔ <span class="name-glow">አይሚሮ</span> ነኝ</span>
+          </h1>
+          <p class="intro">
+            <span class="lang-en">
+              Passionate about business, technology, continuous learning, and discovering new knowledge.
+            </span>
+            <span class="lang-am">
+              ለቢዝነስ፣ ለቴክኖሎጂ፣ ለቀጣይነት ያለው ትምህርት እና አዳዲስ እውቀቶችን ለማግኘት ፍላጎት ያለኝ ነኝ።
+            </span>
+          </p>
+          <div class="hero-buttons">
+            <a href="#hobbies" class="btn btn-primary">
+              <span class="lang-en">View Hobbies</span>
+              <span class="lang-am">የትርፍ ጊዜ ማሳለፊያዎችን ይመልከቱ</span>
+            </a>
+            <a href="index.html" class="btn btn-outline">
+              <span class="lang-en">Back to Home</span>
+              <span class="lang-am">ወደ መነሻ ተመለስ</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hobbies Section -->
+      <section id="hobbies" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">
+            <span class="lang-en">1. Hobbies</span>
+            <span class="lang-am">1. የትርፍ ጊዜ ማሳለፊያዎች</span>
+          </h2>
+          <p class="section-text">
+            <span class="lang-en">Things Aimiro enjoys doing and improving every day.</span>
+            <span class="lang-am">አይሚሮ በየቀኑ ማድረግ እና ማሻሻል የሚወዳቸው ነገሮች።</span>
+          </p>
+
+          <div class="grid">
+            <article class="card hobby-card">
+              <div class="icon">💼</div>
+              <h3>
+                <span class="lang-en">A business man</span>
+                <span class="lang-am">የቢዝነስ ሰው</span>
+              </h3>
+            </article>
+
+            <article class="card hobby-card">
+              <div class="icon">💻</div>
+              <h3>
+                <span class="lang-en">Learning new computer skills</span>
+                <span class="lang-am">አዳዲስ የኮምፒውተር ክህሎቶችን መማር</span>
+              </h3>
+            </article>
+
+            <article class="card hobby-card">
+              <div class="icon">&lt;/&gt;</div>
+              <h3>
+                <span class="lang-en">Exploring technology and computer programming.</span>
+                <span class="lang-am">ቴክኖሎጂን እና የኮምፒውተር ፕሮግራሚንግን ማሰስ።</span>
+              </h3>
+            </article>
+
+            <article class="card hobby-card">
+              <div class="icon">🔎</div>
+              <h3>
+                <span class="lang-en">Discovering new information and knowledge.</span>
+                <span class="lang-am">አዳዲስ መረጃዎችን እና እውቀትን ማግኘት።</span>
+              </h3>
+            </article>
+
+            <article class="card hobby-card">
+              <div class="icon">🗣️</div>
+              <h3>
+                <span class="lang-en">Improving English communication skills.</span>
+                <span class="lang-am">የእንግሊዝኛ መግባባት ክህሎትን ማሻሻል።</span>
+              </h3>
+            </article>
+
+            <article class="card hobby-card">
+              <div class="icon">📚</div>
+              <h3>
+                <span class="lang-en">Reading educational science books.</span>
+                <span class="lang-am">ትምህርታዊ የሳይንስ መጻሕፍትን ማንበብ።</span>
+              </h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          <span class="lang-en">&copy; 2026 Aimiro. All rights reserved.</span>
+          <span class="lang-am">&copy; 2026 አይሚሮ። መብቱ በህግ የተጠበቀ ነው።</span>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>

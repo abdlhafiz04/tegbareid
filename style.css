@@ -1,0 +1,455 @@
+/* Easy-to-edit Human / Skin-Tone colors (Dark mode default) */
+:root {
+  /* Human / Skin-Tone Palette */
+  --skin-fair: #ffdbac;
+  --skin-light: #f1c27d;
+  --skin-medium: #e0ac69;
+  --skin-tan: #c68642;
+  --skin-brown: #8d5524;
+  --skin-dark: #4a2c1d;
+
+  /* Theme Colors */
+  --bg: #1a120d;
+  --bg-alt: #241913;
+  --header-bg: rgba(26, 18, 13, 0.94);
+  --card: #2e2018;
+  --border: #5c4033;
+  --text: #fceee6;
+  --muted: #d6b8a5;
+  --green: var(--skin-medium);
+  --blue-light: var(--skin-light);
+  --btn-text: #1a120d;
+}
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.page {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+/* Hide the toggle checkboxes */
+.toggle-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Language Toggle (English default, Amharic when checked) */
+.lang-am {
+  display: none;
+}
+
+#lang-toggle:checked ~ .page .lang-en {
+  display: none;
+}
+
+#lang-toggle:checked ~ .page .lang-am {
+  display: inline;
+}
+
+/* Brightness Toggle (Dark default, Light when checked) */
+.mode-light {
+  display: none;
+}
+
+#light-toggle:checked ~ .page .mode-dark {
+  display: none;
+}
+
+#light-toggle:checked ~ .page .mode-light {
+  display: inline;
+}
+
+#light-toggle:checked ~ .page {
+  --bg: #fdf5ee;
+  --bg-alt: #f5e6d8;
+  --header-bg: rgba(253, 245, 238, 0.95);
+  --card: #fffaf5;
+  --border: #e0c3ae;
+  --text: #2e1d14;
+  --muted: #6b4c3b;
+  --green: var(--skin-brown);
+  --blue-light: var(--skin-tan);
+  --btn-text: #fffaf5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  background-color: var(--header-bg);
+  border-bottom: 1px solid var(--border);
+  z-index: 10;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  gap: 16px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.logo .dot {
+  color: var(--green);
+  text-shadow: 0 0 10px rgba(224, 172, 105, 0.55);
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 0.95rem;
+  transition: color 0.2s, text-shadow 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--blue-light);
+  text-shadow: 0 0 8px rgba(241, 194, 125, 0.5);
+}
+
+/* Top Toggle Buttons (Language & Brightness) */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle-btn {
+  display: inline-block;
+  cursor: pointer;
+  user-select: none;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-radius: 20px;
+  border: 1px solid var(--blue-light);
+  color: var(--text);
+  background-color: var(--card);
+  transition: border-color 0.2s, box-shadow 0.2s, color 0.2s;
+}
+
+.toggle-btn:hover {
+  border-color: var(--green);
+  color: var(--green);
+  box-shadow: 0 0 10px rgba(224, 172, 105, 0.35);
+}
+
+#lang-toggle:focus-visible ~ .page label[for="lang-toggle"],
+#light-toggle:focus-visible ~ .page label[for="light-toggle"] {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+/* Hero Section with warm human-tone glow */
+.hero {
+  padding: 100px 0 80px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(224, 172, 105, 0.18), transparent 42%),
+    radial-gradient(circle at 80% 30%, rgba(198, 134, 66, 0.2), transparent 42%);
+}
+
+.subtitle {
+  color: var(--green);
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  text-shadow: 0 0 10px rgba(224, 172, 105, 0.35);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.name-glow {
+  background: linear-gradient(90deg, var(--green), var(--blue-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.intro {
+  max-width: 580px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--green), var(--blue-light));
+  color: var(--btn-text);
+  box-shadow: 0 0 18px rgba(224, 172, 105, 0.3), 0 0 28px rgba(198, 134, 66, 0.22);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 24px rgba(224, 172, 105, 0.45), 0 0 36px rgba(198, 134, 66, 0.35);
+}
+
+.btn-outline {
+  border: 1px solid var(--blue-light);
+  color: var(--blue-light);
+}
+
+.btn-outline:hover {
+  border-color: var(--green);
+  color: var(--green);
+  box-shadow: 0 0 14px rgba(224, 172, 105, 0.25);
+}
+
+/* Sections */
+.section {
+  padding: 70px 0;
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.section-text {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+/* Cards Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 22px;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--green);
+  box-shadow: 0 0 18px rgba(224, 172, 105, 0.22), 0 0 28px rgba(198, 134, 66, 0.18);
+}
+
+.icon {
+  font-size: 1.6rem;
+  color: var(--green);
+  text-shadow: 0 0 10px rgba(224, 172, 105, 0.4);
+  margin-bottom: 14px;
+}
+
+.card:nth-child(even) .icon {
+  color: var(--blue-light);
+  text-shadow: 0 0 10px rgba(241, 194, 125, 0.4);
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Tags inside Service Cards */
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tags li {
+  background-color: var(--bg);
+  border: 1px solid rgba(224, 172, 105, 0.45);
+  color: var(--blue-light);
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Hobby Cards (Aimiro page) */
+.hobby-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hobby-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0;
+}
+
+/* About Section */
+.about-box {
+  max-width: 700px;
+  text-align: center;
+}
+
+.about-box p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin-top: 12px;
+}
+
+.about-box strong {
+  color: var(--text);
+}
+
+/* Contact Section & Cards */
+.contact-section {
+  background-color: #f5e6d8;
+  border-top: 2px solid var(--green);
+}
+
+.contact-section .section-title {
+  color: #2e1d14;
+}
+
+.contact-section .section-text {
+  color: #5c4033;
+}
+
+.contact-card {
+  display: block;
+  text-align: center;
+  word-break: break-word;
+  background-color: #fffaf5;
+  border-color: var(--skin-tan);
+  color: #2e1d14;
+}
+
+.contact-logo {
+  width: 44px;
+  height: 44px;
+  margin-bottom: 12px;
+}
+
+.contact-card h3 {
+  color: #2e1d14;
+}
+
+.contact-card p {
+  color: #5c4033;
+  font-weight: 600;
+}
+
+.contact-card:hover {
+  background-color: #f9e7d2;
+  border-color: var(--green);
+  box-shadow: 0 0 18px rgba(224, 172, 105, 0.4), 0 0 28px rgba(198, 134, 66, 0.3);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 70px 0 55px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-right {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
